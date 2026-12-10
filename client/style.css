@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; max-width: 480px; margin: 2rem auto; }
+
+#board { width: 100%; }
+
+#fen { width: 100%; padding: 0.4rem; font-family: monospace; margin: 0.3rem 0; }
+
+.buttons { display: flex; gap: 0.5rem; }

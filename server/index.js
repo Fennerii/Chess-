@@ -8,6 +8,7 @@ const PORT = 3000;
 
 app.use(express.json());
 //allows json reading
+app.use(express.static('client'))
 
 //confirms running
 app.get('/', (req, res) => {
