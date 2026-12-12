@@ -8,17 +8,18 @@
 </head>
 <body>
   <h1>Chess+</h1>
-  <p>Imatate the board here</p>
+  <p>Paste a FEN to find the best move</p>
+
+  <label for="fen">FEN</label>
+  <input id="fen" type="text" value="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1">
+  <button id="load-btn">Load FEN</button>
 
   <div id="board"></div>
   <p id="status"></p>
 
-  <label for="fen">FEN</label>
-  <input id="fen" type="text">
-  <div class="buttons">
-    <button id="load-btn">Load FEN</button>
-    <button id="reset-btn">Reset</button>
-  </div>
+  <p id="result">Best move: -</p>
+  <p id="line">Line: -</p>
+  <p id="stats">Positions searched: -</p>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
